@@ -401,3 +401,7 @@ FodyWeavers.xsd
 
 # OpenSpec
 openspec/
+
+# Ignore stray superpowers/ dirs (local research worktrees), but keep docs/superpowers/ (wayfinder specs & notes)
+superpowers/
+!docs/superpowers/
